@@ -3,3 +3,49 @@ Copyright 2026 Alexandru-Ionuț Chiuță (Alexio) <alexio@trom.tf>
 
 This product is licensed under the Apache License, Version 2.0 (see LICENSE).
 Versions released before 2026-12-02 were released under the MIT License.
+
+VietAR — NOTICE (licențe și componente terțe)
+
+Codul și textele proprii ale aplicației (index.html, sw.js, manifest.webmanifest,
+lista de 519 taxoni) sunt oferite de Alexandru-Ionuț Chiuță sub licența Apache-2.0
+(vezi LICENSE și antetul din index.html).
+
+Licența Apache-2.0 NU se aplică componentelor terțe de mai jos, care rămân sub licențele lor.
+Informațiile de licență sunt cele publicate de proiectele respective (metadatele
+pachetelor npm / fișele de pe huggingface.co) și trebuie reconfirmate din pachetele
+originale la fiecare actualizare a fișierelor din vendor/.
+
+Componente incluse în repository (vendor/)
+- vendor/transformers/transformers.min.js — @huggingface/transformers 3.8.1
+  (Hugging Face): Apache-2.0. Bundle-ul conține și onnxruntime-web (Microsoft, MIT)
+  și @huggingface/jinja (MIT).
+- vendor/c2pa-web/ — @contentauth/c2pa-web 0.11.0 (Content Authenticity Initiative /
+  Adobe): MIT sau Apache-2.0, după alegere. Include module de dependență (de ex.
+  highgain, ts-deepmerge) cu licențele lor.
+- vendor/c2pa/ — c2pa 0.30.17 (Content Authenticity Initiative / Adobe): fișierele
+  poartă antetul „Copyright 2021 Adobe"; pachetul este publicat sub MIT sau Apache-2.0.
+  Textul exact al licenței se verifică în pachetul npm.
+
+Componente încărcate la rulare (nu sunt în repository)
+- ONNX Runtime Web (WASM), de la cdn.jsdelivr.net: MIT.
+- Modelele Xenova/clip-vit-base-patch16, Xenova/vit-base-patch16-224 și
+  Xenova/ast-finetuned-audioset-10-10-0.4593, de la huggingface.co: licența fiecărui
+  model este cea din fișa lui de pe huggingface.co și nu este acoperită de licența Apache-2.0.
+  Proveniență și licențe, cât s-a putut verifica la 27.10.2026 (modelele sunt conversii
+  ONNX publicate de contul „Xenova"; licența conversiei în sine NU a fost verificată:
+  fișele Xenova/* de pe huggingface.co nu au putut fi deschise la această verificare):
+  - CLIP: modelul original aparține OpenAI (lucrarea „Learning Transferable Visual Models
+    From Natural Language Supervision", arXiv 2103.00020). Licența greutăților: de verificat.
+  - ViT: originalul google/vit-base-patch16-224 (Google) poartă eticheta de licență
+    apache-2.0 pe huggingface.co (verificat); lucrările citate: arXiv 2010.11929 și 2006.03677.
+    Licența conversiei Xenova: de verificat.
+  - AST: originalul MIT/ast-finetuned-audioset-10-10-0.4593 (autor „MIT" pe huggingface.co);
+    licență BSD-3-Clause conform unei pagini terțe (endorlabs.com), neconfirmată pe fișa
+    oficială. Licența conversiei Xenova: de verificat.
+  Nu se afirmă nicio acuratețe pe specii: niciuna nu a fost măsurată în acest depozit.
+
+Fonturi încorporate în index.html (data: URI)
+- Fraunces și Spline Sans: SIL Open Font License 1.1.
+
+Mărci: Anthropic, OpenAI, Hugging Face, Adobe, C2PA/Content Credentials și celelalte
+nume sunt ale deținătorilor lor și sunt folosite doar descriptiv.
