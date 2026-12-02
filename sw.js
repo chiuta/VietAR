@@ -1,7 +1,7 @@
 /*
   ====================================================================
   Autor: Alexandru-Ionuț Chiuță (Alexio)
-  LICENȚĂ: TRADE-FREE + MIT — fără troc (TROM · trom.tf), vezi LICENSE
+  LICENȚĂ: TRADE-FREE + Apache-2.0 — fără troc (TROM · trom.tf), vezi LICENSE
   Sprijin: Buy Me a Coffee https://buymeacoffee.com/echo.of.the.strings
   ====================================================================
 */
