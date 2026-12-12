@@ -2,6 +2,10 @@
 
 Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README (secțiunea „History / Changelog”), neschimbate.
 
+## 20.3.5 — 2026-12-13
+
+- `version.json` rămăsese la 20.2.3, deși pagina era 20.3.4: la prima încărcare din fiecare sesiune, verificarea de versiune ștergea cache-ul aplicației și modelele descărcate, dezînregistra service worker-ul și reîncărca pagina, apoi afișa mereu „nepotrivire de versiune”. `version.json` este din nou egal cu versiunea paginii (audit 2026-12-13)
+
 ## 20.3.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
