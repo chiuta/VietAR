@@ -83,8 +83,8 @@
     "vietar.cfg",
     "vietar.lang"
   ],
-  "sizeBytes": 1211635,
-  "sha256": "27d129d7f6467fe9f14907555cdfb240eab1eabb7d7c54a1514d68f0c4562dcc",
+  "sizeBytes": 1211642,
+  "sha256": "5df5b8396587353c171bbc2791e262d0230f611c1feb6fb88bc0bf5aa760b368",
   "csp": {
     "present": true,
     "directives": {
