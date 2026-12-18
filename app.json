@@ -83,8 +83,8 @@
     "vietar.cfg",
     "vietar.lang"
   ],
-  "sizeBytes": 1211878,
-  "sha256": "eda192a7f3e446fd2d8417dc2ee053eb2abbea99962be9248aed5fa49e432e26",
+  "sizeBytes": 1241282,
+  "sha256": "678abca070921c933ddfe5fbad61aae1b3de08785504d578c973358c3c9b6399",
   "csp": {
     "present": true,
     "directives": {
@@ -131,6 +131,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -150,6 +151,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
