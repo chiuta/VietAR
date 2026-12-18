@@ -83,8 +83,8 @@
     "vietar.cfg",
     "vietar.lang"
   ],
-  "sizeBytes": 1241282,
-  "sha256": "678abca070921c933ddfe5fbad61aae1b3de08785504d578c973358c3c9b6399",
+  "sizeBytes": 1241470,
+  "sha256": "eb03053303c9081e8e042269a474803d7c84968ac999211d9ff326e87325b813",
   "csp": {
     "present": true,
     "directives": {
@@ -166,5 +166,16 @@
     "iff_loc",
     "iff_seen",
     "vietar_lang"
-  ]
+  ],
+  "quality": {
+    "scores": {
+      "perf": 58,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
